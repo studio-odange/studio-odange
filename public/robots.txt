@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://studio-odange.github.io/studio-odange/sitemap.xml
